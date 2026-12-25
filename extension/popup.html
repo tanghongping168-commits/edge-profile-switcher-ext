@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WorkBuddy 账号切换</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <img src="icons/switch-48.png" width="42" height="42" alt="">
+        <div>
+          <h1>WorkBuddy</h1>
+          <p>开放平台账号切换</p>
+        </div>
+      </header>
+
+      <button id="open-current" class="current" type="button">
+        <span>在当前 Edge 窗口打开</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+
+      <section aria-labelledby="accounts-heading">
+        <div class="section-heading">
+          <h2 id="accounts-heading">独立账号窗口</h2>
+          <button id="add-account" class="text-button" type="button" disabled>＋ 添加账号</button>
+        </div>
+        <p id="empty" class="empty" hidden>添加后，在新窗口完成一次 WorkBuddy 登录。</p>
+        <ul id="accounts"></ul>
+        <form id="account-editor" hidden>
+          <label for="account-name">账号备注</label>
+          <input id="account-name" name="name" placeholder="例如 工作账号" maxlength="36" required>
+          <div class="form-actions">
+            <button id="cancel-editor" class="text-button" type="button">取消</button>
+            <button id="save-account" class="primary" type="submit">创建并打开</button>
+          </div>
+        </form>
+      </section>
+      <p id="status" role="status" hidden></p>
+    </main>
+  </body>
+</html>

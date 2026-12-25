@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "WorkBuddy 账号切换",
+  "description": "在 Microsoft Edge 中打开各自保留登录状态的 WorkBuddy 开放平台账号窗口。",
+  "version": "1.0.1",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwo96js1ag79Fgk8b6yCv2qWkxObs/t2q11LcmLNbA/V+Fdsf3goko6UG3KgAmsy76nJKjvMC7Us5PHiGUNuxwCfppDh7Tv09MxidWixZECPP8C8rVwV0b+vCJiRniw+My7jRavJOHq4OZHXFiFzjiSZmgbSaH6RavgToqRJFzeSoV9q+c/syfZxHv0S5QQqWTNf3YRDanu8DzL4zC9yCC9ooLkTQWUzIij1QefD6G6AszszACKe28Gh/w4WQW1Bq59Ubx6im2LZFavwcTB9pUWbNKM85n+Os67K/Z2K9Z3RQ+8IEyOUTgbtaaVZ1omXYRsYIlyQxHn/8qxTXIBQtQQIDAQAB",
+  "incognito": "not_allowed",
+  "permissions": ["nativeMessaging"],
+  "action": {
+    "default_title": "WorkBuddy 账号切换",
+    "default_popup": "extension/popup.html",
+    "default_icon": {
+      "16": "extension/icons/switch-16.png",
+      "32": "extension/icons/switch-32.png",
+      "48": "extension/icons/switch-48.png"
+    }
+  },
+  "icons": {
+    "16": "extension/icons/switch-16.png",
+    "32": "extension/icons/switch-32.png",
+    "48": "extension/icons/switch-48.png",
+    "128": "extension/icons/switch-128.png"
+  }
+}
